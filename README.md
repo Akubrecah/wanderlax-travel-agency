@@ -122,5 +122,4 @@ Westlands, Nairobi, Kenya 00100
 📧 info@twendeafricatours.com
 
 ---
-
-*Built with ❤️ by the Twende Africa Tours Team*
+*(c) Twende Africa Tours Team*
